@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9A7E4C1B-5D32-4F81-A8C6-2B19E4F7D301}</ProjectGuid>
+    <RootNamespace>TvnViewerRaykol</RootNamespace>
+    <ProjectName>TvnViewer-Raykol</ProjectName>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion Condition="'$(WindowsTargetPlatformVersion)'==''">10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset Condition="'$(PlatformToolset)'==''">v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset Condition="'$(PlatformToolset)'==''">v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <PlatformToolset Condition="'$(PlatformToolset)'==''">v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <PlatformToolset Condition="'$(PlatformToolset)'==''">v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup>
+    <TargetName>tvnviewer</TargetName>
+    <OutDir>$(SolutionDir)build\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir);..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalManifestDependencies>type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='X86' publicKeyToken='6595b64144ccf1df' language='*';%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir);..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalManifestDependencies>type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='amd64' publicKeyToken='6595b64144ccf1df' language='*';%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir);..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalManifestDependencies>type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='X86' publicKeyToken='6595b64144ccf1df' language='*';%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir);..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>..\upstream\tvnviewer;..\upstream;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>comctl32.lib;crypt32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalManifestDependencies>type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' processorArchitecture='amd64' publicKeyToken='6595b64144ccf1df' language='*';%(AdditionalManifestDependencies)</AdditionalManifestDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+
+  <!-- Raykol custom extension sources (upstream/ remains 100% untouched) -->
+  <ItemGroup>
+    <ClCompile Include="HostBookStore.cpp" />
+    <ClCompile Include="HostBookDialogs.cpp" />
+    <ClCompile Include="HostBookPanel.cpp" />
+    <ClCompile Include="RaykolLoginDialog.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="HostBookStore.h" />
+    <ClInclude Include="HostBookDialogs.h" />
+    <ClInclude Include="HostBookPanel.h" />
+  </ItemGroup>
+
+  <!-- Upstream TightVNC Viewer sources (excluding LoginDialog.cpp) -->
+  <ItemGroup>
+    <ClCompile Include="..\upstream\tvnviewer\AboutDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\AuthenticationDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\BuildTime.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ConfigurationDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ConnectionData.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ConnectionListener.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ControlTrayIcon.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\DesktopWindow.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\FileExistDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\FileInfoListView.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\FileRenameDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\FileTransferMainDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\FsWarningDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\HelpDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\main.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\NamingDefs.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\NewFolderDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\OptionsDialog.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ResourceStrings.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ScaleManager.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\TvnViewer.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerCmdLine.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerCollector.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerInstance.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerMenu.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerVncAuthHandler.cpp" />
+    <ClCompile Include="..\upstream\tvnviewer\ViewerWindow.cpp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ResourceCompile Include="..\upstream\tvnviewer\tvnviewer.rc" />
+  </ItemGroup>
+
+  <!-- Upstream static library dependencies -->
+  <ItemGroup>
+    <ProjectReference Include="..\upstream\client-config-lib\client-config-lib.vcxproj">
+      <Project>{97b29c1c-a911-41ab-9c88-019d9d827bfe}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\config-lib\config-lib.vcxproj">
+      <Project>{879bd0d5-a4c5-40a3-8dc5-0a1bb6e616c7}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\file-lib\file-lib.vcxproj">
+      <Project>{615b5b2e-792e-4883-ba75-763aec249f8a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\ft-client-lib\ft-client-lib.vcxproj">
+      <Project>{de53a4a7-a76f-4b7f-8104-8c5ecb836bd1}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\ft-common\ft-common.vcxproj">
+      <Project>{469c12d6-1a5a-42ee-a30b-47b6bb2f49ef}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\gui\gui.vcxproj">
+      <Project>{97d4f12a-916c-4cb2-b4d9-f0d35128065a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\io-lib\io-lib.vcxproj">
+      <Project>{bbbc0986-6499-483d-a608-905d6930c55a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\libjpeg\libjpeg.vcxproj">
+      <Project>{4793826b-b077-4d75-a36c-66c9724c08f4}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\log-writer\log-writer.vcxproj">
+      <Project>{f9a69a98-b750-4242-b6af-de87e4201216}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\network\network.vcxproj">
+      <Project>{9d22d911-02a4-4497-8c15-0ba34c6ca1fb}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\region\region.vcxproj">
+      <Project>{14a47432-7ab8-4ca1-a36e-81117aabfd2c}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\rfb\rfb.vcxproj">
+      <Project>{cea92b3a-5467-4cc7-80a6-227891f96c05}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\thread\thread.vcxproj">
+      <Project>{5f629934-ed68-4d38-9ba5-cf3a139a44a1}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\util\util.vcxproj">
+      <Project>{e45bf60d-c8fd-4f07-a307-25596be1d256}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\viewer-core\viewer-core.vcxproj">
+      <Project>{3ea91983-d9eb-4369-8167-130122bfdf07}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\win-system\win-system.vcxproj">
+      <Project>{56eadc5b-9c2c-431c-9275-98fe9088518b}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\upstream\zlib\zlib.vcxproj">
+      <Project>{f9597c92-5d25-4a3c-bad6-8a2566fddd6f}</Project>
+    </ProjectReference>
+  </ItemGroup>
+
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
